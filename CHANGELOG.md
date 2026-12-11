@@ -3,6 +3,10 @@
 
 # Changelog
 
-Keep a Changelog format. Semantic Versioning from 0.0.1.
+Keep a Changelog format, Semantic Versioning from 0.1.0.
 
 ## [Unreleased]
+
+### Chore
+
+- initial commit
