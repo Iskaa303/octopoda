@@ -1,0 +1,11 @@
+# SPDX-FileCopyrightText: 2026 Iskaa303
+# SPDX-License-Identifier: OSL-3.0
+
+edition = "2024"
+style_edition = "2024"
+max_width = 100
+use_field_init_shorthand = true
+newline_style = "Unix"
+
+# Nightly formatting is not enforced, so unstable options stay off:
+# import grouping, comment wrapping and line-overflow errors churn more than they help.

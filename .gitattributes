@@ -1,0 +1,16 @@
+# SPDX-FileCopyrightText: 2026 Iskaa303
+# SPDX-License-Identifier: OSL-3.0
+
+* text=auto eol=lf
+
+*.rs      text diff=rust
+*.toml    text
+*.yml     text
+*.md      text
+*.typ     text
+
+*.pdf     binary -diff
+*.png     binary -diff
+*.svg     text
+
+Cargo.lock text

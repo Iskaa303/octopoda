@@ -1,0 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Iskaa303
+# SPDX-License-Identifier: OSL-3.0
+
+[alias]
+xtask = "run --target-dir target/xtask --color always --package xtask --bin xtask --"
+validate = "xtask validate"

@@ -1,0 +1,32 @@
+# SPDX-FileCopyrightText: 2026 Iskaa303
+# SPDX-License-Identifier: OSL-3.0
+
+name: Changelog
+
+on:
+  push:
+    branches: [main]
+    tags: [v*]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: changelog
+  cancel-in-progress: true
+
+jobs:
+  changelog:
+    name: regenerate CHANGELOG.md
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo xtask changelog --out CHANGELOG.md
+      - uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "chore(changelog): update"
+          file_pattern: CHANGELOG.md
