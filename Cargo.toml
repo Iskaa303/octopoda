@@ -1,0 +1,53 @@
+# SPDX-FileCopyrightText: 2026 Iskaa303
+# SPDX-License-Identifier: OSL-3.0
+
+[workspace]
+resolver = "3"
+members = ["crates/*", "xtask"]
+
+[workspace.package]
+version = "0.0.1-alpha.1"
+edition = "2024"
+rust-version = "1.85"
+license = "OSL-3.0"
+authors = ["Iskaa303"]
+repository = "https://github.com/Iskaa303/octopoda"
+
+[workspace.dependencies]
+octopoda = { version = "0.0.1-alpha.1", path = "crates/octopoda" }
+octopoda-core = { version = "0.0.1-alpha.1", path = "crates/octopoda-core" }
+octopoda-nn = { version = "0.0.1-alpha.1", path = "crates/octopoda-nn" }
+octopoda-sim = { version = "0.0.1-alpha.1", path = "crates/octopoda-sim" }
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+missing_docs = "warn"
+unreachable_pub = "warn"
+missing_debug_implementations = "warn"
+rust_2018_idioms = { level = "warn", priority = -1 }
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+cargo = { level = "warn", priority = -1 }
+
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "deny"
+unimplemented = "deny"
+dbg_macro = "deny"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+debug = "line-tables-only"
+
+[profile.bench]
+inherits = "release"

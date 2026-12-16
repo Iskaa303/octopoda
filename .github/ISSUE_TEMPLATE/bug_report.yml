@@ -1,0 +1,51 @@
+# SPDX-FileCopyrightText: 2026 Iskaa303
+# SPDX-License-Identifier: OSL-3.0
+
+name: Bug report
+description: Something is broken in a crate or a check.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Pre-alpha. Missing crates, empty modules and stubs are expected.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: Commands, inputs, the smallest case that shows it.
+    validations:
+      required: true
+  - type: input
+    id: crate
+    attributes:
+      label: Crate and version
+      placeholder: octopoda-sim 0.0.0
+    validations:
+      required: true
+  - type: input
+    id: toolchain
+    attributes:
+      label: Toolchain
+      description: First line of `rustc -vV`.
+      placeholder: rustc 1.99.1 (7cf61ebde 2026-01-01)
+    validations:
+      required: false
+  - type: textarea
+    id: validate
+    attributes:
+      label: Output of `cargo xtask validate`
+      render: shell
+    validations:
+      required: false

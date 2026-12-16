@@ -1,0 +1,22 @@
+# SPDX-FileCopyrightText: 2026 Iskaa303
+# SPDX-License-Identifier: OSL-3.0
+
+/target
+**/*.rs.bk
+Cargo.lock.bak
+
+# devenv / direnv
+.devenv/
+.direnv/
+.pre-commit-config.yaml
+
+# Editor and OS noise
+*.swp
+*~
+.DS_Store
+
+# Local output: rasters, chip images, benchmark data
+/out/
+*.octo
+*.raster
+criterion/

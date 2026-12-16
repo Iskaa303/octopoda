@@ -1,0 +1,12 @@
+version = 1
+SPDX-PackageName = "octopoda"
+SPDX-PackageSupplier = "Iskaa303"
+SPDX-PackageDownloadLocation = "https://github.com/Iskaa303/octopoda"
+
+# Generated lockfiles carry no comment syntax to tag. Re-created by cargo and devenv.
+
+[[annotations]]
+path = ["Cargo.lock", "devenv.lock"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Iskaa303"
+SPDX-License-Identifier = "CC0-1.0"

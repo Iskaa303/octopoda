@@ -1,0 +1,40 @@
+# SPDX-FileCopyrightText: 2026 Iskaa303
+# SPDX-License-Identifier: OSL-3.0
+
+name: Feature request
+description: A capability that is missing, or a design that should change.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What cannot be done today, and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: The smallest change that solves it.
+    validations:
+      required: true
+  - type: dropdown
+    id: crate
+    attributes:
+      label: Crate
+      options:
+        - octopoda
+        - octopoda-core
+        - octopoda-nn
+        - octopoda-sim
+        - xtask
+        - docs and tooling
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
